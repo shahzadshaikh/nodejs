@@ -1,0 +1,77 @@
+Q1. Display Personal Information
+Write a Node.js program to create variables for your name, age, city, and course. Display all the information using 
+console.log().  --Done
+
+Q2. Calculate Two Numbers
+Write a Node.js program to store two numbers and display their:
+
+Addition
+Subtraction
+Multiplication
+Division
+Remainder -- Done
+
+Q3. Check Even or Odd
+Write a program to store a number and check whether it is Even or Odd.  Done
+
+Q4. Find the Largest Number
+Create three variables containing three different numbers. Write a program to find and display the largest number
+ using if-else.     Done
+
+Q5. Student Result
+Create variables for marks of five subjects. Calculate and display:
+
+Total marks
+Percentage
+Grade   Done
+
+Use if-else to determine the grade.
+
+Q6. Print Numbers
+Write a Node.js program to print numbers from 1 to 50 using a for loop. Done
+
+Also display only the numbers that are divisible by 5.
+Done
+
+Q7. Multiplication Table
+Write a program to print the multiplication table of a given number from 1 to 10.
+
+Example:
+
+5 x 1 = 5
+5 x 2 = 10
+...
+5 x 10 = 50
+
+Done
+
+Q8. Reverse a Number
+Write a Node.js program to reverse a given number.
+
+Example:
+
+Input: 12345
+Done
+Output: 54321
+
+Q9. Create Functions
+Create the following functions:
+
+add()
+subtract()
+multiply()
+divide()
+
+Each function should accept two numbers and return the result. Call all four functions and display their results.
+Done
+Q10. Simple ATM Program ⭐
+Create a simple ATM program using variables, conditions, and functions.
+
+The program should support:
+
+1. Check Balance
+2. Deposit
+3. Withdraw
+4. Exit
+
+Implement separate functions for each operation.

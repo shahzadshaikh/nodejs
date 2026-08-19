@@ -1,0 +1,18 @@
+Express js
+
+Node js is single threaded.
+
+event loop
+
+node js async and fast.
+is node js really single threaded?
+yes it is single thread request process only by one
+
+..................
+npm :- node package manager
+
+    dns
+    http
+    os 
+    path
+    with or without promise
